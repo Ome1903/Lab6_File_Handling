@@ -1,5 +1,5 @@
 PYTHON FILE-HANDLING PROCESSING REPORT
---------------------------------------
+---------------------------------------
 Last Name: Olermo
 Student ID: TUPM-26-1925
 Seed Digit: 5
